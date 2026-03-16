@@ -1,0 +1,2 @@
+[console_scripts]
+agentchaos = agentchaos.cli:cli

@@ -1,0 +1,24 @@
+llm:
+  agent_model: "gpt-4o"
+  judge_model: "gpt-4o-mini"
+  task_model: "gpt-4o-mini"
+  temperature: 0.7
+  max_tokens: 1024
+
+pipeline:
+  num_tasks: 50000
+  runs_per_task: 4
+  max_steps_per_run: 8
+  failure_rate: 0.2
+  judge_threshold: 0.6
+  similarity_threshold: 0.95
+  concurrency: 20
+  shard_size: 10000
+  task_batch_size: 20
+
+paths:
+  data_dir: "data"
+  tasks_dir: "data/tasks"
+  trajectories_dir: "data/trajectories"
+  judged_dir: "data/judged"
+  final_dir: "data/final"
